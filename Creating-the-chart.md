@@ -15,7 +15,7 @@ as this particular pie chart we are creating will be based on the imaginary surv
 
 Here we are creating the slices of the pie chart for each individual type of transport we had on our imaginary survey.
 The code is pretty straight forward we are creating a slice giving it a name, value and slice colour.
-The slice colour is random and will be taken from a random list of available colours, this ensures our pie chart will look different every time and two slices of the pie chart will never look the same.
+We have made the slice colour random and will be taken from a random list of available colours, this ensures our pie chart will look different every time and two slices of the pie chart will never look the same. If however you do want your own custom colours this is also possible.
 
         // Setup the pie slices
         Slice walkers = new Slice();
