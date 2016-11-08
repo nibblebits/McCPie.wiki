@@ -1,4 +1,4 @@
-Just like any JComponent McCPie can be added to a Panel or a JFrame.
+Just like any JComponent McCPie can be added to a JPanel or a JFrame.
 This document will show you how to use the McCPie library.
 
 Please see the full example here: http://codejaw.com/ynpgq or here http://pastebin.com/kdivvU3v
