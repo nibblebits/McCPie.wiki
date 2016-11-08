@@ -5,7 +5,7 @@ Please see the full example here: http://codejaw.com/ynpgq or here http://pasteb
 
 If you follow the example pastes above you would of noticed how to get the McCPie working, if not let me further explain.
 
-Here we create the McCPie instance and give it a title of Transport 2016, This title was chosen
+Here we create the McCPie instance and give it a title of "Transport 2016", This title was chosen
 as this particular pie chart we are creating will be based on the imaginary survey the imaginary people have filled in on how they transport day to day.
 
     // Create a new instance of the McCPie chart.
