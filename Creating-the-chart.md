@@ -8,21 +8,20 @@ If you follow the example pastes above you would of noticed how to get the McCPi
 Here we create the McCPie instance and give it a title of Transport 2016, This title was chosen
 as this particular pie chart we are creating will be based on the imaginary survey the imaginary people have filled in on how they transport day to day.
 
-  // Create a new instance of the McCPie chart.
+  <// Create a new instance of the McCPie chart.
         McCPie chart = new McCPie();
         // Set the title of the chart
-        chart.setTitle("Transport 2016");
+        chart.setTitle("Transport 2016");>
 
 Here we are creating the slices of the pie chart for each individual type of transport we had on our imaginary survey.
 The code is pretty straight forward we are creating a slice giving it a name, value and slice colour.
 The slice colour is random and will be taken from a random list of available colours, this ensures our pie chart will look different every time and two slices of the pie chart will never look the same.
-
    // Setup the pie slices
         Slice walkers = new Slice();
         walkers.setName("Walkers");
         walkers.setValue(30);
         walkers.setColour(chart.getRandomAvailableSolidColour());
-        
+
         Slice cyclists = new Slice();
         cyclists.setName("Cyclists");
         cyclists.setValue(10);
