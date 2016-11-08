@@ -54,6 +54,7 @@ Please add it to your Java project and run the file.
     
 `}`
 
+
 ![Example output from the code above](http://i.imgur.com/aidNUwl.png)
 
 If you followed this document correctly you should see something like the screenshot above.
