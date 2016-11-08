@@ -56,7 +56,7 @@ So we now create a JFrame add the pie chart to it and set it visible.
         frame.setSize(800, 500);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
-You can see example output below for how this may look:
+You can see example output below for how the chart may look upon completion of this document:
 
 ![Example output from the code above](http://i.imgur.com/aidNUwl.png)
 
