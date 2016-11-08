@@ -8,13 +8,10 @@ If you follow the example pastes above you would of noticed how to get the McCPi
 Here we create the McCPie instance and give it a title of Transport 2016, This title was chosen
 as this particular pie chart we are creating will be based on the imaginary survey the imaginary people have filled in on how they transport day to day.
 
-
-
-
-  // Create a new instance of the McCPie chart.
-        McCPie chart = new McCPie();
-        // Set the title of the chart
-        chart.setTitle("Transport 2016");
+    // Create a new instance of the McCPie chart.
+    McCPie chart = new McCPie();
+    // Set the title of the chart
+    chart.setTitle("Transport 2016");
 
 Here we are creating the slices of the pie chart for each individual type of transport we had on our imaginary survey.
 The code is pretty straight forward we are creating a slice giving it a name, value and slice colour.
