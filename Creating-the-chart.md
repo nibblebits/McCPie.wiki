@@ -4,7 +4,7 @@ This document will show you how to use the McCPie library.
 Below is some simple code that demonstrates how the McCPie library can be used.
 Please add it to your Java project and run the file.
 
-`import com.mccarthydaniel.McCPie.McCPie;
+import com.mccarthydaniel.McCPie.McCPie;
 import com.mccarthydaniel.McCPie.Slice;
 import com.mccarthydaniel.McCPie.exceptions.NoColoursAvailableException;
 import javax.swing.JFrame;
@@ -53,7 +53,7 @@ public class McCPieExample {
     }
     
 }
-`
+
 
 
 ![Example output from the code above](http://i.imgur.com/aidNUwl.png)
